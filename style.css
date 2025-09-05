@@ -7,10 +7,11 @@
   font-family: "Alice", serif;
   line-height: 150%;
   color: #573A37;
+  
 }
 
 body {
-  background-image: url(./assets/bg-image.jpg);
+  background-image: url(assets/bg-image.jpg);
   background-size: cover;
 }
 
@@ -50,8 +51,7 @@ h2 {
 
 }
 
-h1,
-h2 {
+h1, h2 {
   color: #291B1A;
   margin-bottom: 4px;
   line-height: 150%;
